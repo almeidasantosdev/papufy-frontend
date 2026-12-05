@@ -212,7 +212,7 @@ export function SearchBar({
                   const nextUf = e.target.value;
                   setUf(nextUf);
                 }}
-                className="h-11 shrink-0 rounded-xl border border-papufy-border bg-gray-50 px-2 text-sm font-semibold outline-none"
+                className="select-field shrink-0"
                 aria-label="Estado"
               >
                 {BRAZIL_STATES.map((s) => (
@@ -224,7 +224,7 @@ export function SearchBar({
               <select
                 value={cidade}
                 onChange={(e) => applyLocationFromForm(e.target.value, uf)}
-                className="input-field h-11 min-w-0 flex-1 rounded-xl"
+                className="select-field min-w-0 flex-1"
                 aria-label="Cidade"
                 disabled={cities.length === 0}
               >

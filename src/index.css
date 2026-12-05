@@ -124,6 +124,39 @@ body {
   box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25);
 }
 
+/* Native <select> on iOS clips text when padding + line-height exceed a fixed height.
+   Keep 16px font so iOS Safari does not zoom on focus. */
+.select-field {
+  -webkit-appearance: none;
+  appearance: none;
+  box-sizing: border-box;
+  width: auto;
+  min-height: 2.75rem;
+  height: auto;
+  padding: 0 2rem 0 0.5rem;
+  font-size: 1rem;
+  line-height: normal;
+  font-weight: 600;
+  border-radius: 0.75rem;
+  border: 1px solid var(--color-papufy-border);
+  color: inherit;
+  background-color: #f9fafb;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%23475569' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.65rem center;
+  background-size: 0.75rem;
+  outline: none;
+}
+
+.select-field:disabled {
+  opacity: 0.5;
+}
+
+.select-field:focus {
+  border-color: var(--color-papufy-brand);
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25);
+}
+
 @keyframes slideIn {
   from {
     opacity: 0;
